@@ -1,6 +1,6 @@
 # Elo Tech - SaaS Platform
 
-A full-stack SaaS platform for modern businesses, built with Next.js, NestJS, and Convex.
+A full-stack SaaS platform for modern businesses, built with Next.js, NestJS, and Convex....
 
 ## Project Structure
 
